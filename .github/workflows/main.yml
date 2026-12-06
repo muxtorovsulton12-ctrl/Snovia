@@ -9,7 +9,7 @@ jobs:
         with:
           node-version: 20
       - run: npm install
-            - run: npm run dmg -- --publish never
+      - run: npm run dmg -- --publish never
       - uses: actions/upload-artifact@v4
         with:
           name: Snovia-dmg
